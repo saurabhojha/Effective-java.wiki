@@ -1,2 +1,2 @@
 **CHAPTER 1: CREATING AND DESTROYING OBJECTS**
-> ITEM 1: Consider Static Factory Methods Instead of Constructors.
+> [ITEM 1: Consider static factory methods instead of constructors.](https://github.com/saurabhojha/Effective-java/wiki/Item-1:-Consider-static-factory-methods-instead-of-constructors.)
