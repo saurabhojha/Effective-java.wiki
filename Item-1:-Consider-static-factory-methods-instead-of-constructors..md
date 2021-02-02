@@ -76,16 +76,16 @@ class Pixel {
        // a mode variable to decide which color has to be assigned.
        Pixel(int shade,int mode) {
               if(mode==1) {
-                     Pixel(shade,0,0); //Red if mode is 1
+                     this(shade,0,0); //Red if mode is 1
               }
               else if(mode==2) {
-                     Pixel(0,shade,0); //Blue if mode is 2
+                     this(0,shade,0); //Blue if mode is 2
               }
               else if(mode==3) {
-                     Pixel(0,0,shade); //Green if mode is 3
+                     this(0,0,shade); //Green if mode is 3
               }
               else {
-                     Pixel(shade,shade,shade); //Gray life 
+                     this(shade,shade,shade); //Gray life 
               }
        }
 }
