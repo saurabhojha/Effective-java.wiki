@@ -106,20 +106,20 @@ class Pixel {
               this.b = b;
        }
 
-       public static void mixedPixel(int r,int g,int b) {
-              Pixel(r,g,b);
+       public static Pixel mixedPixel(int r,int g,int b) {
+              return new Pixel(r,g,b);
        }
 
-       public static void redPixel(int r) {
-              Pixel(r,0,0);
+       public static Pixel redPixel(int r) {
+              return new Pixel(r,0,0);
        }
 
-       public static void greenPixel(int g) {
-              Pixel(0,g,0);
+       public static Pixel greenPixel(int g) {
+              return new Pixel(0,g,0);
        }
 
-       public static void bluePixel(int b) {
-              Pixel(0,0,b);
+       public static Pixel bluePixel(int b) {
+              return new Pixel(0,0,b);
        }
 }
 ```
@@ -188,27 +188,27 @@ reduces the no of methods/classes that a client might have to deal with.
 ```java
 class Pixel {
        private int r,g,b;
-       //Private constructor to create a pixel with mixure of shades
+       //Private constructor to create a pixel
        private Pixel(int r,int g,int b) {
               this.r = r;
               this.g = g;
               this.b = b;
        }
 
-       public static void mixedPixel(int r,int g,int b) {
-              Pixel(r,g,b);
+       public static Pixel mixedPixel(int r,int g,int b) {
+              return new Pixel(r,g,b);
        }
 
-       public static void redPixel(int r) {
-              Pixel(r,0,0);
+       public static Pixel redPixel(int r) {
+              return new Pixel(r,0,0);
        }
 
-       public static void greenPixel(int g) {
-              Pixel(0,r,0);
+       public static Pixel greenPixel(int g) {
+              return new Pixel(0,g,0);
        }
 
-       public static void bluePixel(int b) {
-              Pixel(0,0,b);
+       public static Pixel bluePixel(int b) {
+              return new Pixel(0,0,b);
        }
 }
 ```
@@ -231,39 +231,40 @@ class AlphaPixel extends Pixel {
 **So we could do something like:**
 
 ```java
-class Alpha {
-       int alpha;
-       //..
-}
-
 class Pixel {
        private int r,g,b;
-       private Alpha a; //Composition of Alpha in the Pixel Class.
-
-       //Private constructor to create a pixel with mixure of shades
+       //Private constructor to create a pixel
        private Pixel(int r,int g,int b) {
               this.r = r;
               this.g = g;
               this.b = b;
        }
 
-       public static void mixedPixel(int r,int g,int b) {
-              Pixel(r,g,b);
+       public static Pixel mixedPixel(int r,int g,int b) {
+              return new Pixel(r,g,b);
        }
 
-       public static void redPixel(int r) {
-              Pixel(r,0,0);
+       public static Pixel redPixel(int r) {
+              return new Pixel(r,0,0);
        }
 
-       public static void greenPixel(int g) {
-              Pixel(0,r,0);
+       public static Pixel greenPixel(int g) {
+              return new Pixel(0,g,0);
        }
 
-       public static void bluePixel(int b) {
-              Pixel(0,0,b);
+       public static Pixel bluePixel(int b) {
+              return new Pixel(0,0,b);
        }
 }
 ```
+
+```java
+class Alpha {
+       int alpha;
+       Pixel pixel; // Composition of pixel in alpha.
+}
+```
+Although this might not be the best use of composition, it gives an idea how it can overcome the problem of inheritance in certain cases.
 
 2. A second shortcoming of static factory methods is that they are hard for programmers to find.
 They might not stand out as much as constructors do in the documentation.
