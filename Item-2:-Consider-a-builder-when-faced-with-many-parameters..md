@@ -23,4 +23,6 @@ With so many parameters in place, it's time to analyse different techniques we c
 ### **Anti-pattern:**
  These are certain patterns in software development that are considered bad practices. These patterns should be strictly avoided.
 
-## ** The telescoping constructor anti-pattern: **
+## The telescoping constructor anti-pattern:
+
+A telescoping constructor anti-pattern 
