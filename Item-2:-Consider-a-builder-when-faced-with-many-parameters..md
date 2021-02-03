@@ -199,7 +199,7 @@ Our Chitti class implemented this way would be as follows:
 ```java
 class Chitti {
     
-    public static enum RELATION {TOYFRIEND,BOYFRIEND};
+    private static enum RELATION {TOYFRIEND,BOYFRIEND};
     //Required parameters.
     private final int speedInThz;
     private final int memoryInZettabyte;
@@ -223,8 +223,8 @@ class Chitti {
 
     public static class ChittiBuilder {
         //Required parameters.
-        private int speedInThz;
-        private int memoryInZettabyte;
+        private final int speedInThz;
+        private final int memoryInZettabyte;
 
         // Optional parameters.
         private RELATION relationWithSana = RELATION.TOYFRIEND;
@@ -236,17 +236,8 @@ class Chitti {
             this.speedInThz = speedInThz;
             this.memoryInZettabyte = memoryInZettabyte;
         }
-        //setters for field initialisation.
-        public ChittiBuilder setSpeedInThz(int speedInThz) {
-            this.speedInThz = speedInThz;
-            return self();
-        }
-    
-        public ChittiBuilder setMemoryInZettabyte(int memoryInZettabyte) {
-            this.memoryInZettabyte = memoryInZettabyte;
-            return self();
-        }
-
+        
+        //Setters for optional fields.
         public ChittiBuilder setFireResistance(boolean fireResistance) {
             this.fireResistance = fireResistance;
             return self();
@@ -290,7 +281,6 @@ class Chitti {
         +" tera hertz. Memory: "+this.getmemoryInZettabyte()+" Zettabyte.";
     }
 }
-
 ```
 
 This method has many advantages.
