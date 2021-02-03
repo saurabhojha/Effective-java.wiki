@@ -211,7 +211,7 @@ class Chitti {
     private final boolean handGun;
 
     //constructor for object creation.
-    public Chitti(ChittiBuilder chittiBuilder) {
+    private Chitti(ChittiBuilder chittiBuilder) {
 
        this.speedInThz = chittiBuilder.speedInThz;
        this.memoryInZettabyte = chittiBuilder.memoryInZettabyte;
