@@ -199,7 +199,7 @@ Our Chitti class implemented this way would be as follows:
 ```java
 class Chitti {
     
-    private static enum RELATION {TOYFRIEND,BOYFRIEND};
+    public static enum RELATION {TOYFRIEND,BOYFRIEND};
     //Required parameters.
     private final int speedInThz;
     private final int memoryInZettabyte;
