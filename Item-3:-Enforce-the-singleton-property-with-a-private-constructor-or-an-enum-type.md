@@ -369,5 +369,7 @@ public  enum Singleton {
 There are a few disadvantages of this approach.
 1. Enums are inherently eager initialisation. You cannot lazy load them.
 2. In case you are unsure about a class remaining singleton in future, enums are not a good choice.
+3. Enums cannot extend classes. This limits the enum singletons.
 
+_**This approach is similar to the public field approach, but it is more concise, provides the serialization machinery for free, and provides an ironclad guarantee against multiple instantiation, even in the face of sophisticated serialization or reflection attacks. This approach may feel a bit unnatural, but a single-element enum type is often the best way to implement a singleton.**_
  
