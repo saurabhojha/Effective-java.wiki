@@ -253,7 +253,7 @@ Caused by: java.lang.RuntimeException: Private constructor invoked!!
 
 **3. Making lazy loading serialisation safe:**
 
-The singleton class we made is still not serialisation proof. If we serialise and then deserialise the object of our singleton, we end up 
+The singleton class we made is still not serialisation safe. If we serialise and then deserialise the object of our singleton, we end up 
 with two instances. 
 The code below demonstrates the same.
 ```java
