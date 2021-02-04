@@ -103,28 +103,20 @@ This implementation however is not a good implementation.
 The implementation above is not thread safe.
 
 ```java
-public static void main(String[] args)
-    {
-        Thread t1 = new Thread(new Runnable() {
-            @Override
-            public void run() {
-                Singleton s1 = Singleton.getInstance();
-                System.out.println("Instance 1 hash:" + s1.hashCode());
-            }
+ public static void main(String[] args) {
+        Thread t1 = new Thread(() -> {
+            Singleton s1 = Singleton.getInstance();
+            System.out.println("Instance 1 hash:" + s1.hashCode());
         });
 
-        Thread t2 = new Thread(new Runnable() {
-            @Override
-            public void run() {
-                Singleton s2 = Singleton.getInstance();
-                System.out.println("Instance 2 hash:" + s2.hashCode());
-            }
+        Thread t2 = new Thread(() -> {
+            Singleton s2 = Singleton.getInstance();
+            System.out.println("Instance 2 hash:" + s2.hashCode());
         });
 
         t1.start();
         t2.start();
     }
-
 ```
 The code above generates the following output:
 ```java
