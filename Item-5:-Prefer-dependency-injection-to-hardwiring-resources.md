@@ -154,8 +154,9 @@ void addChocolateTopping(Cake cake) {
     cake.addToppingToCake(topping);
 }
 ```
+Click [here](https://engineering.monstar-lab.com/2019/10/02/simplifying-dependency-injection-and-ioc-concepts-with-typescript) and [here](https://medium.com/better-programming/the-3-types-of-dependency-injection-141b40d2cebc) to read more examples of dependency injection.
 
-Even though the advantages of dependency injection are great, with a large number of dependency, maintaining and writing clean code becomes difficult. To eliminate this issue, we have dependency injection frameworks, that do the heavy-lifting for us. One such dependency injection framework is Spring, which is used for rapid application development in java.
+Even though the advantages of dependency injection are great, with a large number of dependencies, maintaining and writing clean code becomes difficult. To eliminate this issue, we have dependency injection frameworks, that do the heavy-lifting for us. One such dependency injection framework is Spring, which is used for rapid application development in java.
 
 ### Inversion of control:
 Till now, we have been writing codes where we were responsible for creating and managing the objects. Inversion of control states that instead of us doing these tasks, delegate it to some other class to handle these, and let the class in hand focus on it's main objective. This inversion of control principle along with dependency injection form the basis of dependency management frameworks. These frameworks have containers that create, manage and inject dependencies. This greatly reduces the boilerplate code that one has to write in addition to the main functionalities of the class. These frameworks thus improve the readability, maintainability and flexibility of the code. However, it may seem too magical at times, since a lot of implementation is hidden, and can result in code which is difficult to debug or understand. 
