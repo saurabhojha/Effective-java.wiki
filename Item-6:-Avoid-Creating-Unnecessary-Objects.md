@@ -115,4 +115,4 @@ The difference in performance emerges from the fact that in the findSumWrapper f
 
 Another way to reduce object creation is by maintaining our own object pool. This however, should be done in situation where the cost of creation of objects outweigh the nuances of maintaining the object pool (for example, maintaining object pool for database connection resources). 
 
-A great read on the topic of smart object management can be found [here](https://www.infoworld.com/article/2076539/java-performance-programming--part-1--smart-object-management-saves-the-day.html?page=2).
+A great read on the topic of smart object management can be found [here](https://www.infoworld.com/article/2076539/java-performance-programming--part-1--smart-object-management-saves-the-day.html).
